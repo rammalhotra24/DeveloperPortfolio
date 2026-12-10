@@ -1,0 +1,26 @@
+=== CURRENT DIRECTORY ===
+/home/ram_malhotra/DeveloperPortfolio
+
+=== DIRECTORY LISTING ===
+total 40
+drwxr-xr-x 8 ram_malhotra ram_malhotra 4096 Dec 10 11:12 .
+drwxr-x--- 5 ram_malhotra ram_malhotra 4096 Dec 10 11:15 ..
+drwxr-xr-x 7 ram_malhotra ram_malhotra 4096 Dec 10 11:16 .git
+-rw-r--r-- 1 ram_malhotra ram_malhotra   34 Dec 10 11:16 .gitignore
+drwxr-xr-x 2 ram_malhotra ram_malhotra 4096 Dec 10 11:08 API
+drwxr-xr-x 2 ram_malhotra ram_malhotra 4096 Dec 10 11:16 Linux
+drwxr-xr-x 2 ram_malhotra ram_malhotra 4096 Dec 10 11:08 Portfolio
+-rw-r--r-- 1 ram_malhotra ram_malhotra   20 Dec 10 11:07 README.md
+drwxr-xr-x 2 ram_malhotra ram_malhotra 4096 Dec 10 11:08 Screenshots
+drwxr-xr-x 2 ram_malhotra ram_malhotra 4096 Dec 10 11:08 ShellScripts
+
+=== CURRENT USER ===
+ram_malhotra
+
+=== RUNNING PROCESSES (TOP 5) ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.4  24608 15632 ?        Ss   10:52   0:06 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  10:52   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   10:52   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  10:52   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          59  0.0  0.4  50660 17416 ?        S<s  10:52   0:00 /usr/lib/systemd/systemd-journald
