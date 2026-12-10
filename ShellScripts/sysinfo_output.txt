@@ -1,0 +1,18 @@
+==================================================
+Name: Ram N Malhotra | Roll No: 2601410037 | Date: Thu Dec 10 11:23:38 UTC 2026
+==================================================
+CPU Model & Cores:
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i3-N305
+NUMA node0 CPU(s):                       0-7
+
+Memory (Total / Used):
+Total: 3.7Gi | Used: 413Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+    912 wsl-pro-service  1.6
+      1 systemd          0.3
+    107 systemd-udevd    0.1
+==================================================
+Report generated successfully.
